@@ -4,7 +4,7 @@ Research a new idea in up to **10 minutes**, then explain it aloud in your own w
 
 **[Try the spotlight effect challenge](https://curio-sandy-nine.vercel.app/?topic=spotlight-effect)**
 
-![Curio’s Spotlight Effect research timer, with a button to start speaking](docs/curio-spotlight.jpg)
+![Curio’s Spotlight Effect research timer, with a button to start speaking](curio-spotlight.jpg)
 
 ## How it works
 
